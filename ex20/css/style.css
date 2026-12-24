@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #111317;
+  color: #f3f4f6;
+}
+
+.svg-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.lab-wrapper {
+  width: 100%;
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.khung-anh {
+  background-color: #1c2226;
+  border-radius: 12px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.anh-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.nhan-anh {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  background-color: rgba(0, 0, 0, 0.65);
+  color: #ffffff;
+}
+
+#preview-img {
+  display: block;
+  width: 240px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  filter: grayscale(1);
+  transform: none;
+  transition: filter 0.35s ease, transform 0.35s ease;
+}
+
+#preview-img[data-effect="gray"] {
+  filter: grayscale(1);
+  transform: none;
+}
+
+#preview-img[data-effect="xray"] {
+  filter: invert(1) grayscale(1);
+  transform: none;
+}
+
+#preview-img[data-effect="invert"] {
+  filter: invert(1);
+  transform: none;
+}
+
+#preview-img[data-effect="fliph"] {
+  filter: none;
+  transform: scaleX(-1);
+}
+
+#preview-img[data-effect="flipv"] {
+  filter: none;
+  transform: scaleY(-1);
+}
+
+#preview-img[data-effect="glow"] {
+  filter: drop-shadow(0 0 14px #ffd700);
+  transform: none;
+}
+
+#preview-img[data-effect="shadow"] {
+  filter: drop-shadow(4px 6px 8px rgba(0, 0, 0, 0.55));
+  transform: none;
+}
+
+#preview-img[data-effect="bold-shadow"] {
+  filter: drop-shadow(8px 10px 4px rgba(0, 0, 0, 0.85));
+  transform: none;
+}
+
+#preview-img[data-effect="drop-shadow"] {
+  filter: drop-shadow(12px 16px 18px rgba(0, 0, 0, 0.7));
+  transform: none;
+}
+
+#preview-img[data-effect="blur"] {
+  filter: blur(3px);
+  transform: none;
+}
+
+#preview-img[data-effect="wave"] {
+  filter: url(#song);
+  transform: skewX(6deg);
+}
+
+#preview-img[data-effect="mask"] {
+  filter: contrast(1.8) brightness(0.85);
+  transform: none;
+}
+
+#preview-img[data-effect="alpha"] {
+  filter: opacity(0.4);
+  transform: none;
+}
+
+.chu-nghe-thuat {
+  margin: 0;
+  font-style: italic;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #f7e28b, #d4af37, #fff3b0, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.nut-hieu-ung {
+  border: 1px solid #39424a;
+  background-color: #242b30;
+  color: #e5e7eb;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.nut-hieu-ung:hover {
+  border-color: #2d6efd;
+}
+
+.nut-hieu-ung.active {
+  background-color: #2d6efd;
+  border-color: #2d6efd;
+  color: #ffffff;
+}
