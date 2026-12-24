@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page-wrap">
+    <form class="the-dk" id="registerForm" novalidate>
+      <h1 class="form-title">Đăng ký tài khoản</h1>
+      <p class="form-subtitle">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+      <div class="field-group">
+        <label for="fullname">Họ và tên</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          class="input"
+          placeholder="Nhập họ và tên"
+          autocomplete="name"
+        />
+        <div class="tb" id="fullnameMsg" aria-live="polite"></div>
+      </div>
+
+      <div class="field-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          class="input"
+          placeholder="example@domain.com"
+          autocomplete="email"
+        />
+        <div class="tb" id="emailMsg" aria-live="polite"></div>
+      </div>
+
+      <div class="field-group">
+        <label for="password">Mật khẩu</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          class="input"
+          placeholder="Ít nhất 6 ký tự"
+          autocomplete="new-password"
+        />
+        <div class="tb" id="passwordMsg" aria-live="polite"></div>
+      </div>
+
+      <div class="field-group">
+        <label for="confirmPassword">Xác nhận mật khẩu</label>
+        <input
+          type="password"
+          id="confirmPassword"
+          name="confirmPassword"
+          class="input"
+          placeholder="Nhập lại mật khẩu"
+          autocomplete="new-password"
+        />
+        <div class="tb" id="confirmPasswordMsg" aria-live="polite"></div>
+      </div>
+
+      <button type="submit" class="btn-submit">Đăng ký</button>
+      <div class="form-summary" id="formSummary" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
