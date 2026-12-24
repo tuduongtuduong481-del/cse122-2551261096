@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222222;
+}
+
+.khung-4-vung {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  min-height: 100vh;
+}
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  background: #C62828 url("../images/Nen_banner.jpg") center / cover no-repeat;
+  color: #ffffff;
+}
+
+.banner img {
+  height: 56px;
+  width: auto;
+}
+
+.banner h1 {
+  font-size: 22px;
+}
+
+.menu-doc {
+  grid-area: menu;
+  width: 200px;
+  background: linear-gradient(180deg, #C62828, #8E0000);
+}
+
+.menu-doc a {
+  display: block;
+  padding: 12px 14px;
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.menu-doc a:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+main {
+  grid-area: main;
+  background-color: #FFFFFF;
+  padding: 20px;
+}
+
+main h2 {
+  margin-bottom: 14px;
+  color: #C62828;
+}
+
+.hop-vang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background-color: #FFE082;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+.hop-vang a {
+  color: #222222;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.khung-nd {
+  border: 1px solid #dddddd;
+  padding: 18px;
+  line-height: 1.6;
+}
+
+.quang-cao {
+  grid-area: qc;
+  width: 160px;
+  padding: 12px;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.quang-cao img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .khung-4-vung {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .menu-doc,
+  .quang-cao {
+    width: 100%;
+  }
+}
