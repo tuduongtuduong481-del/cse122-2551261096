@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: #222222;
+}
+
+.bai-viet {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  width: 880px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+.cot-anh img {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+
+.tieu-de {
+  margin: 0 0 14px;
+  font-size: 28px;
+  line-height: 1.25;
+  color: #c9a227;
+  text-shadow: 1px 1px 0 #ffffff, 2px 3px 4px rgba(0, 0, 0, 0.28);
+}
+
+.khung-noi-dung {
+  border: 2px dashed #e07b00;
+  border-radius: 8px;
+  padding: 16px 18px;
+  background-color: #fffdf8;
+}
+
+.khung-noi-dung p {
+  margin: 0 0 12px;
+  line-height: 1.65;
+}
+
+.khung-noi-dung p:last-child {
+  margin-bottom: 0;
+}
+
+.dia-danh {
+  color: #c62828;
+  font-weight: 700;
+}
