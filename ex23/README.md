@@ -1,6 +1,8 @@
 # Bài 23: Thư viện ảnh với hiệu ứng Hover Zoom
 
 Bài tập môn CSE122, Chương 3: CSS3 hiện đại. Trang hiển thị 6 danh thắng Việt Nam trên lưới 3 cột. Khi rê chuột vào ảnh, ảnh phóng to mượt mà bên trong khung bo góc.
+## ảnh chụp đề mô
+![Uploading Ảnh chụp màn hình (442).png…]()
 
 ## Cấu trúc thư mục
 
@@ -63,7 +65,7 @@ Sau đó mở `index.html` bằng trình duyệt, hoặc dùng extension Live Se
 }
 ```
 
-## Điều em rút ra
+## Suy ra được
 
 - `overflow: hidden` phải đặt ở khung chứa, không phải ở thẻ `img`.
 - `transition` đặt ở trạng thái bình thường thì ảnh mượt cả khi rê vào và rê ra.
