@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 22 - Sáng / Tối</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="trang">
+    <header class="thanh-dau">
+      <h1>Chế độ Tối / Sáng</h1>
+      <button
+        type="button"
+        class="cong-gat"
+        id="nut-gat"
+        aria-label="Chuyển đổi giao diện"
+        aria-pressed="false"
+      ></button>
+    </header>
+
+    <main class="noi-dung">
+      <article class="the">
+        <h2>Biến CSS</h2>
+        <p>
+          Khai báo màu tại <code>:root</code> cho chế độ Sáng và ghi đè trên
+          <code>body.toi</code> cho chế độ Tối.
+        </p>
+      </article>
+
+      <article class="the">
+        <h2>Chuyển đổi bằng JavaScript</h2>
+        <p>
+          Bấm nút gạt để bật/tắt lớp <code>toi</code> trên <code>body</code> và cập
+          nhật trạng thái hiển thị.
+        </p>
+      </article>
+
+      <article class="the">
+        <h2>Chuyển màu mượt</h2>
+        <p>
+          Dùng <code>transition</code> để nền, viền và nút gạt đổi màu mượt mà.
+        </p>
+      </article>
+    </main>
+
+    <footer class="trang-thai" id="dong-trang-thai">
+      Trạng thái hiện tại: Sáng
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
