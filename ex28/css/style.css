@@ -1,0 +1,11 @@
+.main-wrap {
+  max-width: var(--max-width, 960px);
+}
+
+.h-380 {
+  height: 380px;
+}
+
+.carousel-caption .bg-black {
+  width: min(90%, 540px);
+}
