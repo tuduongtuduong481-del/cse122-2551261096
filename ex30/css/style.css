@@ -1,0 +1,29 @@
+.sidebar {
+  width: 230px;
+}
+
+.progress {
+  --bs-progress-height: 6px;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  .row > main.col {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  main .d-flex.mb-7 {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .list-group-item {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
